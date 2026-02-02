@@ -1,0 +1,10 @@
+{
+  "project_name": "Download Organizer",
+  "version": "1.0.0",
+  "description": "Automated download folder organization with Windows Task Scheduler integration",
+  "main_script": "src/main.py",
+  "config_file": "config/settings.json",
+  "log_directory": "logs/",
+  "python_version": "3.7+",
+  "platform": "Windows"
+}

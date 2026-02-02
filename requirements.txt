@@ -1,0 +1,13 @@
+# Download Organizer - Python Dependencies
+
+# Scheduling support
+schedule==1.2.0
+
+# Date/time utilities
+python-dateutil==2.8.2
+
+# Standard library (included with Python)
+# - pathlib (built-in)
+# - logging (built-in)
+# - json (built-in)
+# - shutil (built-in)

@@ -1,0 +1,28 @@
+{
+  "download_path": "C:\\Users\\admin\\Downloads",
+  "schedule_time": "13:00",
+  "run_on_startup": true,
+  "file_mappings": {
+    "Images": [".png", ".jpg", ".jpeg", ".gif", ".bmp", ".svg", ".webp", ".ico", ".tiff"],
+    "PDF Documents": [".pdf"],
+    "Word Documents": [".doc", ".docx"],
+    "PPT Documents": [".ppt", ".pptx"],
+    "Excel Documents": [".xls", ".xlsx", ".csv"],
+    "Videos": [".mp4", ".avi", ".mkv", ".mov", ".wmv", ".flv", ".webm"],
+    "Audio": [".mp3", ".wav", ".flac", ".aac", ".ogg", ".m4a"],
+    "Archives": [".zip", ".rar", ".7z", ".tar", ".gz", ".bz2"],
+    "Code": [".py", ".js", ".html", ".css", ".java", ".cpp", ".c", ".h", ".json", ".xml"],
+    "Installers": [".msi", ".exe", ".dmg", ".pkg", ".deb", ".rpm"],
+    "Others": []
+  },
+  "logging": {
+    "level": "INFO",
+    "retention_days": 30,
+    "console_output": true
+  },
+  "safety": {
+    "skip_extensions": [".sys", ".dll", ".tmp", ".temp"],
+    "handle_duplicates": true,
+    "dry_run": false
+  }
+}

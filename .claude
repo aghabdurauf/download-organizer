@@ -1,0 +1,10 @@
+This directory contains a Claude Code project for automated download folder organization.
+
+Project: Download Organizer
+Version: 1.0.0
+Author: Abdul Rauf Agha
+
+This Python-based automation agent organizes files in your Downloads folder by type,
+with automatic scheduling via Windows Task Scheduler and comprehensive logging.
+
+See claude.md for complete documentation.
